@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Part - Interactive 3D View</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body { font-family: sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+    model-viewer { width: 100%; height: 550px; background: #f0f2f5; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Geneva Cam Base</h1>
+  <p>This is the base plate for the Geneva Cam Test Unit</p>
+
+  <model-viewer src="MFET203GenevaCamBase.glb" alt="3D model of my part"
+    camera-controls touch-action="pan-y" auto-rotate
+    shadow-intensity="1" environment-image="neutral">
+  </model-viewer>
+
+  <p><small>Left-drag: rotate · Scroll/pinch: zoom · Right-drag or Shift+drag: pan</small></p>
+</body>
+</html>
